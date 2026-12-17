@@ -1,0 +1,60 @@
+<div class="border-2 border-dashed border-gray-500 m-4">
+  <div class="h-80 flex flex-col items-center justify-center text-center">
+    <h2 class="text-3xl text-orange-500 mb-10">📄 PRODUCTS</h2>
+    <!-- <p class="text-2xl mb-10">Welcome to the Products Page!</p> -->
+    <!-- Route parameter with routerLink -->
+    <!-- <nav class="flex gap-4">
+      <a [routerLink]="['/pages/product-details', 101]">Laptop</a>
+      <a [routerLink]="['/pages/product-details', 102]">Mobile</a>
+      <a [routerLink]="['/pages/product-details', 103]">Tablet</a>
+    </nav> -->
+
+    <!-- Route parameter with Navigate() -->
+    <!-- <nav class="flex gap-4">
+      <button class="bg-blue-500 text-white px-4 py-1 rounded cursor-pointer" (click)="viewDetails(101)">
+        Laptop
+      </button>
+      <button class="bg-blue-500 text-white px-4 py-1 rounded cursor-pointer" (click)="viewDetails(102)">
+        Mobile
+      </button>
+      <button class="bg-blue-500 text-white px-4 py-1 rounded cursor-pointer" (click)="viewDetails(103)">
+        Tablet
+      </button>
+    </nav> -->
+
+    <!-- Query parameter with routerLink -->
+    <!-- <nav class="flex gap-4">
+      <a [routerLink]="['/pages/products']" [queryParams]="{ category: 'laptop', sort: 'price' }"
+        >Laptop</a
+      >
+      <a [routerLink]="['/pages/products']" [queryParams]="{ category: 'mobile', sort: 'price' }"
+        >Mobile</a
+      >
+      <a [routerLink]="['/pages/products']" [queryParams]="{ category: 'tablet', sort: 'price' }"
+        >Tablet</a
+      >
+    </nav> -->
+
+    <!-- Query parameter with Navigate() -->
+    <nav class="flex gap-4">
+      <button
+        class="bg-blue-500 text-white px-4 py-1 rounded cursor-pointer"
+        (click)="viewDetails('laptop', 'price')"
+      >
+        Laptop
+      </button>
+      <button
+        class="bg-blue-500 text-white px-4 py-1 rounded cursor-pointer"
+        (click)="viewDetails('mobile', 'price')"
+      >
+        Mobile
+      </button>
+      <button
+        class="bg-blue-500 text-white px-4 py-1 rounded cursor-pointer"
+        (click)="viewDetails('tablet', 'price')"
+      >
+        Tablet
+      </button>
+    </nav>
+  </div>
+</div>

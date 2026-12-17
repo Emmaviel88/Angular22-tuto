@@ -1,13 +1,42 @@
 <div class="text-center">
-  <h3>1. Interpolation</h3>
+  <h3 class="text-white bg-red-500">1. Interpolation</h3>
   <p>{{ name }}</p>
   <br />
 
-  <h3>2. Property Binding</h3>
-  <br />
-  <input type="text" [value]="topics" />
+  <h3 class="text-white bg-green-700">2. Property Binding</h3>
+  <input type="text" [value]="topics" class="my-2 w-full max-w-xl border rounded px-2" />
 
   <div class="h-50 w-50 border border-black p-2 mx-auto">
     <img [src]="image" alt="House image" class="w-full h-full object-cover" />
   </div>
+  <br />
+
+  <h3 class="text-white bg-blue-500">3. Event Binding</h3>
+  <button
+    class="text-white text-sm bg-blue-500 rounded px-2 rounded hover:bg-blue-600 cursor-pointer"
+    (click)="onClick()"
+  >
+    Click Me!
+  </button>
+  <br />
+
+  <div class="p-2">
+    <select
+      name=""
+      id=""
+      class="w-50 bg-gray-500 text-white text-md cursor-pointer"
+      (change)="onCountryChange($event)"
+    >
+      <option value="">Select a country</option>
+      <option value="india">India</option>
+      <option value="germany">Germany</option>
+      <option value="france">France</option>
+      <option value="spain">Spain</option>
+    </select>
+  </div>
+  <br />
+
+  <h3 class="text-white bg-blue-500">4. Two-ways Data-Binding with [(ngModel)]</h3>
+  <input type="text" [(ngModel)]="name" class="px-2 my-2 w-full max-w-xl border rounded" />
+  <p class="text-orange-500"><b>name</b> component variable value = {{ name }}</p>
 </div>

@@ -1,2 +1,52 @@
 <!-- <app-user></app-user> -->
-<app-data-binding></app-data-binding>
+<!-- <app-data-binding></app-data-binding> -->
+
+<div class="border-b-2 border-gray-500 py-4 text-center">
+  <h1 class="text-3xl text-blue-700 font-mono">My Angular 22 App</h1>
+</div>
+<nav class="border-b-2 border-gray-500 px-6 py-4">
+  <ul class="flex gap-10 font-mono text-xl">
+    <li>
+      <a
+        routerLink="pages/home"
+        routerLinkActive="text-green-700 font-bold active"
+        class="group mr-4 inline-flex gap-2"
+      >
+        <span>🏠</span>
+        <span class="group-[.active]:underline">Home</span>
+      </a>
+    </li>
+    <li>
+      <a
+        routerLink="pages/about"
+        routerLinkActive="text-green-700 font-bold active"
+        class="group mr-4 inline-flex gap-2"
+      >
+        <span>ℹ️</span>
+        <span class="group-[.active]:underline">About</span>
+      </a>
+    </li>
+    <li>
+      <a
+        routerLink="pages/contact"
+        routerLinkActive="text-green-700 font-bold active"
+        class="group mr-4 inline-flex gap-2"
+      >
+        <span>📞</span>
+        <span class="group-[.active]:underline">Contact</span>
+      </a>
+    </li>
+    <li>
+      <a
+        routerLink="pages/products"
+        routerLinkActive="text-green-700 font-bold active"
+        class="group mr-4 inline-flex gap-2"
+      >
+        <span>📄</span>
+        <span class="group-[.active]:underline">Products</span>
+      </a>
+    </li>
+  </ul>
+</nav>
+
+<router-outlet></router-outlet>
