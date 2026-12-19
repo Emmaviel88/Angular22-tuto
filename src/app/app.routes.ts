@@ -7,6 +7,11 @@ import { Contact } from './pages/contact/contact';
 import { Products } from './pages/products/products';
 import { ProductDetails } from './pages/product-details/product-details';
 import { PageNotFound } from './pages/page-not-found/page-not-found';
+import { Dashboard } from './pages/dashboard/dashboard';
+import { DashboardHome } from './pages/dashboard-home/dashboard-home';
+import { Settings } from './pages/settings/settings';
+import { Profile } from './pages/profile/profile';
+import { Orders } from './pages/orders/orders';
 
 export const routes: Routes = [
   {
@@ -28,15 +33,19 @@ export const routes: Routes = [
   },
   {
     path: 'pages/about',
-    component: About,
+    // component: About,
+    loadComponent: () => import('./pages/about/about').then((c) => c.About),
   },
   {
     path: 'pages/contact',
-    component: Contact,
+    // component: Contact,
+    loadComponent: () => import('./pages/contact/contact').then((c) => c.Contact),
   },
+  // Example of lazzy loading for the products module (if implemented)
   {
     path: 'pages/products',
-    component: Products,
+    // component: Products,
+    loadComponent: () => import('./pages/products/products').then((c) => c.Products),
   },
   {
     path: 'pages/product-details/:id',
@@ -45,6 +54,11 @@ export const routes: Routes = [
   {
     path: 'pages/page-not-found',
     component: PageNotFound,
+  },
+  {
+    // Lazy load the dashboard module routes
+    path: 'pages/dashboard',
+    loadChildren: () => import('./pages/dashboard/dashbord-routes').then((m) => m.DASHBOARD_ROUTES),
   },
   {
     path: '**',

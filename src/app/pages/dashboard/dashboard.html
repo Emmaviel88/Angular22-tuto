@@ -1,0 +1,24 @@
+<div class="flex border-2 border-dashed border-gray-500 m-4 p-5 min-h-[400px]">
+  <nav class="w-1/5">
+    <ul class="flex flex-col gap-4 font-mono text-xl">
+      <li>
+        <a routerLink="home" routerLinkActive="text-green-700 font-bold">🏠 Home</a>
+      </li>
+      <li>
+        <a routerLink="settings" routerLinkActive="text-green-700 font-bold">⚙️ Settings</a>
+      </li>
+      <li>
+        <a routerLink="profile" routerLinkActive="text-green-700 font-bold">👤 Profile</a>
+      </li>
+      <li>
+        <a routerLink="orders" routerLinkActive="text-green-700 font-bold">🛒 Orders</a>
+      </li>
+    </ul>
+  </nav>
+  <!-- Vertical separator between Dashboard navigation and content -->
+  <div class="border-l"></div>
+  <!-- Content area for the selected dashboard section -->
+  <div class="flex-1 flex justify-center items-center">
+    <router-outlet></router-outlet>
+  </div>
+</div>
