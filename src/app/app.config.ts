@@ -6,6 +6,7 @@ export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
     provideRouter(routes),
+    // Enable preloading of all lazy-loaded modules
     // provideRouter(routes, withPreloading(PreloadAllModules)),
   ],
 };
