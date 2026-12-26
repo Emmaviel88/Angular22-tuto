@@ -6,4 +6,14 @@ import { Component } from '@angular/core';
   styleUrl: './about.css',
   templateUrl: './about.html',
 })
-export class About {}
+export class About {
+  isLoggedIn: boolean = true;
+  role = 'admin'; // Possible values: 'admin', 'user', or ''
+
+  users = ['John', 'Jane', 'Bob'];
+  // users = [];
+
+  status = 'active';
+
+  age = 20;
+}

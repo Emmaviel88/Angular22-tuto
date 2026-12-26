@@ -1,6 +1,58 @@
 <div class="border-2 border-dashed border-gray-500 m-4">
-  <div class="h-80 flex-col items-center justify-center text-center">
-    <h2 class="text-3xl text-red-500 mb-10">ℹ️ ABOUT</h2>
-    <p class="text-2xl mb-10">Welcome to the About Page!</p>
+  <div class="h-150 flex-col items-center justify-center text-center">
+    <h2 class="text-3xl text-red-500 mb-5">ℹ️ ABOUT</h2>
+    <p class="text-2xl mb-5">Welcome to the About Page!</p>
+    @if (isLoggedIn) {
+      <p class="text-2xl mb-10">You are logged in!</p>
+    } @else {
+      <p class="text-2xl mb-10">Please Login</p>
+    }
+
+    @if (role === 'admin') {
+      <p class="text-2xl mb-5">Welcome admin!</p>
+    } @else if (role === 'user') {
+      <p class="text-2xl mb-5">Welcome user!</p>
+    } @else {
+      <p class="text-2xl mb-5">Please login!</p>
+    }
+
+    <ul>
+      @for (user of users; track $index) {
+        <li class="text-2xl mb-2">User {{ $index + 1 }} : {{ user }}</li>
+      } @empty {
+        <!-- Displayed when there is nothing in users[] array -->
+        <li class="text-2xl mb-2">No user found in users[].</li>
+      }
+    </ul>
+    <!-- Switch with a string value -->
+    @switch (status) {
+      @case ('active') {
+        <p class="text-2xl mb-5">Status is active.</p>
+      }
+      @case ('inactive') {
+        <p class="text-2xl mb-5">Status is inactive.</p>
+      }
+      @default {
+        <p class="text-2xl mb-5">Unknown status.</p>
+      }
+    }
+    <!-- Switch with a numeric value -->
+    @switch (true) {
+      @case (age < 3) {
+        <p class="text-2xl mb-5">You're a baby.</p>
+      }
+      @case (age < 13) {
+        <p class="text-2xl mb-5">You're a child.</p>
+      }
+      @case (age < 20) {
+        <p class="text-2xl mb-5">You're a teenager.</p>
+      }
+      @case (age >= 20) {
+        <p class="text-2xl mb-5">You're an adult.</p>
+      }
+      @default {
+        <p class="text-2xl mb-5">Unknown age.</p>
+      }
+    }
   </div>
 </div>

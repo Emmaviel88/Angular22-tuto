@@ -1,8 +1,7 @@
 import { Component, inject, OnInit } from '@angular/core';
-import { RouterLink, Router, ActivatedRoute } from '@angular/router';
+import { Router, ActivatedRoute } from '@angular/router';
 
 @Component({
-  imports: [RouterLink],
   selector: 'app-products',
   styleUrl: './products.css',
   templateUrl: './products.html',
