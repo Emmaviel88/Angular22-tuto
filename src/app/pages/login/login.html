@@ -6,7 +6,11 @@
   </ol> -->
   <div class="w-full max-w-xl bg-white border border-gray-300 rounded-xl p-6 shadow">
     <h2 class="text-3xl font-bold text-gray-900 my-6">🔑 Login</h2>
-
+    <div
+      class="text-xl font-italic bg-blue-500 rounded-3xl text-gray-300 text-center py-1 my-3 hover:text-blue-500 hover:bg-gray-300 transition"
+    >
+      Please enter your credentials
+    </div>
     <input
       type="text"
       placeholder="Username"
@@ -19,7 +23,7 @@
     />
     <div class="flex justify-center gap-4">
       <button
-        class="w-60 bg-blue-600 hover:bg-blue-900 text-white font-semi-bold py-2 mb-4 rounded-lg transition"
+        class="w-60 bg-blue-500 hover:bg-blue-700 text-white font-semi-bold py-2 mb-4 rounded-lg transition"
         (click)="onLogin()"
       >
         Login
